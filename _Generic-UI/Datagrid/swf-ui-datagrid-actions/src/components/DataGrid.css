@@ -1,0 +1,255 @@
+.grid-card {
+  overflow: hidden;
+  border-color: #e1e5eb;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(33, 37, 41, 0.06);
+}
+
+.grid-toolbar {
+  min-height: 4.5rem;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.grid-select-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.grid-select-filter label {
+  color: #6c757d;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.grid-select-filter .form-select {
+  width: auto;
+  min-width: 10rem;
+}
+
+.grid-select-filter--column .form-select {
+  width: 100%;
+  min-width: 0;
+}
+
+.grid-title {
+  margin: 0;
+  color: #212529;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.data-grid-table {
+  min-width: 47.5rem;
+}
+
+.data-grid-table th {
+  color: #495057;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.data-grid-table td {
+  color: #343a40;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.data-grid-table .column-heading-row th {
+  padding-top: 0.85rem;
+  padding-bottom: 0.6rem;
+  background: #f8f9fa;
+}
+
+.grid-sort-button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+}
+
+.grid-sort-button:hover {
+  color: #0d6efd;
+}
+
+.grid-sort-button:focus-visible {
+  outline: 2px solid #0d6efd;
+  outline-offset: 3px;
+}
+
+.filter-row th {
+  padding: 0.5rem;
+  background: #fff;
+}
+
+.grid-filter-input {
+  min-width: 6rem;
+}
+
+.empty-state {
+  padding: 2rem 1rem !important;
+  color: #6c757d !important;
+  text-align: center;
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+.empty-state p + p {
+  margin-top: 0.25rem;
+  color: #868e96;
+  font-size: 0.875rem;
+}
+
+.mobile-grid-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1rem 0;
+}
+
+.mobile-grid-controls select {
+  flex: 1;
+  min-width: 0;
+}
+
+.sort-direction-button {
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+.mobile-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  padding: 0.75rem 1rem 0;
+}
+
+.mobile-record-list {
+  padding: 0.75rem 1rem;
+}
+
+.mobile-record {
+  border-color: #e1e5eb;
+  box-shadow: none;
+}
+
+.mobile-record-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.875rem 0.625rem;
+  padding: 0.875rem;
+}
+
+.mobile-record-field {
+  min-width: 0;
+}
+
+.mobile-record-field--primary,
+.mobile-record-actions {
+  grid-column: 1 / -1;
+}
+
+.mobile-record-label {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: #6c757d;
+  font-size: 0.75rem;
+}
+
+.mobile-record-value {
+  overflow-wrap: anywhere;
+  color: #343a40;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.mobile-record-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.grid-pagination {
+  min-height: 4.125rem;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  border-top: 1px solid #e9ecef;
+}
+
+.page-size-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.page-size-control label,
+.page-range {
+  color: #6c757d;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.page-size-control .form-select {
+  width: 4.5rem;
+}
+
+.grid-pagination .pagination {
+  flex-wrap: nowrap;
+}
+
+@media (max-width: 767.98px) {
+  .grid-toolbar {
+    min-height: 4rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .grid-select-filter {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .grid-select-filter .form-select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .grid-pagination {
+    justify-content: center;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .grid-pagination {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .page-size-control label {
+    display: none;
+  }
+
+  .grid-pagination nav {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .grid-pagination .page-link {
+    padding: 0.25rem 0.45rem;
+  }
+}

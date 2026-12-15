@@ -1,0 +1,57 @@
+# Node / React / Vite
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tgz
+
+
+# Rescatar api-log-ghost.txt dentro de Logs
+!**/Logs/
+**/Logs/*
+!**/Logs/api-log-ghost.txt
+
+
+
+# .NET / Visual Studio 2022
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Bb]uild/
+[Rr]esults/
+
+
+# Ignorar todo dentro de bin/ y Bin/
+**/bin/**
+**/Bin/**
+
+# Permitir recorrer subcarpetas
+!**/bin/**/
+!**/Bin/**/
+
+# Rescatar ÚNICAMENTE los archivos .dll
+!**/bin/**/*.dll
+!**/Bin/**/*.dll
+
+
+
+
+
+# Editores y OS
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

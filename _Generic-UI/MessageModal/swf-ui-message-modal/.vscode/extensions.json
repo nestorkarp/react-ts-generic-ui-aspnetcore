@@ -1,0 +1,6 @@
+{
+  "recommendations": [
+    "oxc-project.oxc-vscode",
+    "esbenp.prettier-vscode"
+  ]
+}

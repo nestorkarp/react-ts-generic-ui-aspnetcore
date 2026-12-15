@@ -1,0 +1,39 @@
+{
+  "name": "rrhh-client",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:prod": "vite --mode production",
+    "build": "vite build",
+    "analyze": "vite build --mode analyze",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.4",
+    "axios": "^1.22.0",
+    "bootstrap": "^5.3.9",
+    "react": "^19.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.3.1",
+    "services-swf-ui-messsage-modal": "file:vendor/swf-ui-message-modal-1.0.0.tgz",
+    "swf-ui-datagrid-actions": "file:vendor/swf-ui-datagrid-actions-1.0.0.tgz",
+    "swf-ui-dynamic-form": "file:vendor/swf-ui-dynamic-form-1.0.0.tgz"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.13",
+    "@rolldown/plugin-babel": "^0.3.1",
+    "@types/babel__core": "^7.20.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "oxlint": "^1.94.0",
+    "rollup-plugin-visualizer": "^7.3.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
